@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Socialização do Estágio II — Maria Isabel Silva de Freitas | UNIAVAN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progresso discreta no topo -->
+  <div class="top-progress" aria-hidden="true">
+    <div id="topProgressBar" class="top-progress__bar"></div>
+  </div>
+
+  <!-- =========================================================
+       PRELOADER EDITORIAL (>= 4 segundos)
+       ========================================================= -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="Carregando apresentação">
+    <div class="preloader__stripe" aria-hidden="true"></div>
+    <img class="preloader__dots preloader__dots--tl" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+    <img class="preloader__dots preloader__dots--br" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+    <div class="preloader__stage">
+      <div class="preloader__brands">
+        <img class="preloader__logo" src="assets/uniavan/logo-uniavan.png" alt="Logo UNIAVAN" />
+        <img class="preloader__mec" src="assets/uniavan/selo-mec.png" alt="Nota Máxima no MEC" />
+      </div>
+
+      <span class="preloader__eyebrow">
+        <span class="preloader__dot" aria-hidden="true"></span>
+        Pedagogia · Estágio Supervisionado II
+      </span>
+
+      <h1 class="preloader__title">Socialização do Estágio II</h1>
+      <p class="preloader__subtitle">Observação e Diagnóstico Escolar · Maria Isabel Silva de Freitas</p>
+
+      <div class="preloader__progress-wrap">
+        <div class="preloader__bar">
+          <div id="preloaderFill" class="preloader__fill"></div>
+        </div>
+        <div class="preloader__meta">
+          <span id="preloaderStatus">Preparando identidade institucional UNIAVAN...</span>
+          <span id="preloaderPercent" class="preloader__percent">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <button id="skipPreloader" class="preloader__skip" type="button">Pular abertura</button>
+  </div>
+
+  <!-- =========================================================
+       APRESENTAÇÃO — 12 SLIDES EDITORIAIS
+       ========================================================= -->
+  <main id="deck" class="deck" aria-live="polite">
+
+    <!-- SLIDE 1: CAPA EDITORIAL UNIAVAN -->
+    <section class="slide slide--closing" data-slide="1" data-title="Capa — Socialização do Estágio II" data-time="1 min">
+      <div class="closing-diag" aria-hidden="true"></div>
+      <img class="closing-dots-tl" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+      <img class="closing-dots-tr" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="cover-topbar anim-soft" style="--d: 0">
+          <div class="cover-brands">
+            <img class="cover-logo" src="assets/uniavan/logo-uniavan.png" alt="UNIAVAN — Inteligência Acadêmica" />
+            <img class="cover-mec" src="assets/uniavan/selo-mec.png" alt="Nota Máxima no MEC" />
+          </div>
+          <span class="cover-course">Licenciatura em Pedagogia</span>
+        </header>
+
+        <div class="cover-stage">
+          <div class="cover-copy">
+            <span class="cover-kicker anim-soft" style="--d: 1">Estágio Supervisionado II · Educação Infantil</span>
+
+            <h1 class="cover-title">
+              <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Socialização do</span></span>
+              <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 2">Estágio II</span></span>
+            </h1>
+
+            <p class="cover-subtitle anim-soft" style="--d: 3">Observação e Diagnóstico Escolar</p>
+            <div class="cover-rule anim-draw-x" style="--d: 3" aria-hidden="true"></div>
+
+            <p class="cover-desc anim-soft" style="--d: 4">
+              Olhar a rotina da Educação Infantil com atenção antes de propor qualquer intervenção: o que foi observado, compreendido e transformado na formação docente.
+            </p>
+          </div>
+
+          <div class="cover-art" aria-hidden="true">
+            <svg viewBox="0 0 360 360" fill="none">
+              <g class="cover-art__float">
+                <circle cx="180" cy="180" r="142" stroke="#55AF32" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8" class="anim-svg-stroke" style="--len: 920; --dur: 2s; --d: 2" />
+                <circle cx="180" cy="180" r="106" stroke="#1F6B45" stroke-opacity="0.28" stroke-width="1.5" class="anim-svg-stroke" style="--len: 700; --dur: 1.8s; --d: 3" />
+                <path d="M112 184L158 232L252 126" stroke="#55AF32" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" class="anim-svg-stroke" style="--len: 260; --dur: 1.5s; --d: 4" />
+                <circle cx="180" cy="38" r="7" fill="#55AF32" class="anim-bloom" style="--d: 5" />
+                <circle cx="310" cy="236" r="5" fill="#1F6B45" class="anim-bloom" style="--d: 6" />
+                <circle cx="62" cy="248" r="6" fill="#70AD47" class="anim-bloom" style="--d: 6" />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <footer class="cover-footer">
+          <div class="cover-meta anim-soft" style="--d: 4">
+            <span class="cover-meta__lbl">Discente</span>
+            <span class="cover-meta__val">Maria Isabel Silva de Freitas</span>
+          </div>
+          <div class="cover-meta anim-soft" style="--d: 5">
+            <span class="cover-meta__lbl">Orientadora</span>
+            <span class="cover-meta__val">Profa. Fabiana Teles</span>
+          </div>
+          <div class="cover-meta anim-soft" style="--d: 6">
+            <span class="cover-meta__lbl">Instituição Observada</span>
+            <span class="cover-meta__val">CEI Prof.ª Rosemary Klock</span>
+          </div>
+        </footer>
+      </div>
+
+      <div class="scroll-cue anim-soft" style="--d: 7" aria-hidden="true">
+        <span class="scroll-cue__label">Role para avançar</span>
+        <span class="scroll-cue__line"></span>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: A INSTITUIÇÃO OBSERVADA -->
+    <section class="slide slide--uniavan" data-slide="2" data-title="A Instituição Observada" data-time="1 min">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Identificação da Instituição</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">CEI Professora Rosemary Klock</span></span>
+          </h2>
+          <p class="slide__lead anim-soft" style="--d: 2">Educação Infantil em período integral, sob direção de Monalisa.</p>
+        </header>
+
+        <div class="slide__body">
+          <div class="inst-metrics">
+            <div class="metric-block anim-soft" style="--d: 2">
+              <span class="metric-block__eyebrow">Atendimento</span>
+              <div class="metric-block__big">~<span class="js-count" data-target="115">115</span></div>
+              <p class="metric-block__desc">crianças acompanhadas diariamente com proximidade entre equipe e famílias.</p>
+            </div>
+
+            <div class="inst-divider anim-draw-y" style="--d: 3" aria-hidden="true"></div>
+
+            <div class="metric-block anim-soft" style="--d: 3">
+              <span class="metric-block__eyebrow">Jornada Integral</span>
+              <div class="metric-block__mid">07h00 — 19h00</div>
+              <p class="metric-block__desc">Doze horas contínuas de cuidado, alimentação, brincadeira e aprendizagem.</p>
+            </div>
+
+            <div class="inst-divider anim-draw-y" style="--d: 4" aria-hidden="true"></div>
+
+            <div class="metric-block anim-soft" style="--d: 4">
+              <span class="metric-block__eyebrow">Segmento Ofertado</span>
+              <div class="metric-block__mid">Berçário ao Jardim I</div>
+              <p class="metric-block__desc">Faixa etária atendida atualmente, com expansão planejada na unidade.</p>
+              <div class="segment-track">
+                <span class="segment-track__pill anim-bloom" style="--d: 5">Atual: Berçário → Jardim I</span>
+                <span class="segment-track__pill segment-track__pill--future anim-bloom" style="--d: 6">2027: Jardim II</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="inst-band anim-clip-up" style="--d: 6">
+            <div>
+              <div class="inst-band__tag">Dado que atravessa toda a análise</div>
+              <h3 class="inst-band__title">O prédio é uma residência adaptada</h3>
+            </div>
+            <p class="inst-band__text">
+              O espaço físico compacto ajuda a compreender tanto a proximidade e cooperação da equipe quanto os limites estruturais enfrentados no dia a dia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: COMO O ESTÁGIO FOI REALIZADO -->
+    <section class="slide slide--uniavan" data-slide="3" data-title="Como o Estágio Foi Realizado" data-time="1 min 15 s">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Percurso Metodológico</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Como o Estágio Foi Realizado</span></span>
+          </h2>
+          <p class="slide__lead anim-soft" style="--d: 2">Da autorização inicial ao diário de campo: cada conclusão retorna a um fato observado.</p>
+        </header>
+
+        <div class="slide__body">
+          <div class="journey-stage">
+            <svg class="journey-svg" viewBox="0 0 1200 160" preserveAspectRatio="none" fill="none" aria-hidden="true">
+              <path d="M 40 80 C 200 20, 320 140, 480 80 C 640 20, 780 140, 960 80 C 1060 45, 1130 70, 1170 80"
+                    stroke="#55AF32" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round"
+                    class="anim-svg-stroke" style="--len: 1300; --dur: 1.8s; --d: 2" />
+            </svg>
+
+            <div class="journey-grid">
+              <article class="journey-step anim-soft" style="--d: 2">
+                <span class="journey-step__num"><span class="journey-step__dot anim-bloom" style="--d: 2" aria-hidden="true"></span>01</span>
+                <h3 class="journey-step__title">Autorização e acolhida</h3>
+                <p class="journey-step__desc">Pedido formal à diretora Monalisa e apresentação à equipe pedagógica e de apoio.</p>
+              </article>
+
+              <article class="journey-step anim-soft" style="--d: 4">
+                <span class="journey-step__num"><span class="journey-step__dot anim-bloom" style="--d: 4" aria-hidden="true"></span>02</span>
+                <h3 class="journey-step__title">Observação direta</h3>
+                <p class="journey-step__desc">Vivência no Jardim I acompanhando chegada das crianças, rotina de sala, parque e refeições.</p>
+              </article>
+
+              <article class="journey-step anim-soft" style="--d: 6">
+                <span class="journey-step__num"><span class="journey-step__dot anim-bloom" style="--d: 6" aria-hidden="true"></span>03</span>
+                <h3 class="journey-step__title">Escuta informal</h3>
+                <p class="journey-step__desc">Conversas cotidianas com professoras, agentes, equipe da cozinha e da limpeza.</p>
+              </article>
+
+              <article class="journey-step anim-soft" style="--d: 8">
+                <span class="journey-step__num"><span class="journey-step__dot anim-bloom" style="--d: 8" aria-hidden="true"></span>04</span>
+                <h3 class="journey-step__title">Diário de campo</h3>
+                <p class="journey-step__desc">Registros organizados em episódios concretos para análise ética e fundamentada.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="editorial-foot anim-soft" style="--d: 9">
+            <span class="editorial-foot__bar anim-draw-x" style="--d: 9" aria-hidden="true"></span>
+            <span>Não fui para julgar a escola: fui para entender como ela funciona por dentro.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: O ACOLHIMENTO DE PEDRO (SPLIT ASSIMÉTRICO) -->
+    <section class="slide slide--fullbleed" data-slide="4" data-title="O Acolhimento de Pedro" data-time="1 min 30 s">
+      <div class="pedro-split">
+        <aside class="pedro-left anim-left" style="--d: 0">
+          <div class="pedro-clock">
+            <span class="pedro-clock__tag anim-soft" style="--d: 1">
+              <span class="preloader__dot" aria-hidden="true"></span>
+              Situação Significativa
+            </span>
+            <div class="pedro-clock__time">
+              <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 2">07:55</span></span>
+            </div>
+            <div class="pedro-clock__place anim-soft" style="--d: 3">Turma do Jardim I · Registro em campo</div>
+          </div>
+
+          <svg class="pedro-wave" viewBox="0 0 360 76" fill="none" aria-hidden="true">
+            <g class="pedro-wave__path">
+              <path d="M0 38 Q 45 10, 90 38 T 180 38 T 270 38 T 360 38"
+                    stroke="#8FE66E" stroke-width="2.5" stroke-opacity="0.7"
+                    class="anim-svg-stroke" style="--len: 420; --dur: 1.5s; --d: 3" />
+              <path d="M0 46 Q 45 68, 90 46 T 180 46 T 270 46 T 360 46"
+                    stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.28"
+                    class="anim-svg-stroke" style="--len: 420; --dur: 1.8s; --d: 4" />
+            </g>
+          </svg>
+
+          <blockquote class="pedro-thesis anim-soft" style="--d: 6">
+            “O acolhimento não é intervalo entre atividades: ele é trabalho pedagógico.”
+          </blockquote>
+        </aside>
+
+        <div class="pedro-right">
+          <header style="display:flex;flex-direction:column;gap:4px;">
+            <span class="slide__eyebrow anim-left" style="--d: 1">Cena Observada</span>
+            <h2 class="slide__title">
+              <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 2">O Acolhimento de Pedro</span></span>
+            </h2>
+          </header>
+
+          <article class="pedro-episode anim-soft" style="--d: 3">
+            <span class="pedro-episode__kicker">Evidência 01 · Acolhimento individual</span>
+            <h3 class="pedro-episode__title">Paciência e vínculo no tempo da criança</h3>
+            <p class="pedro-episode__text">
+              Pedro, criança com debilidade auditiva, chegou ao Jardim I sem querer deixar a mãe ir embora. A <strong>agente Dani</strong> o acolheu com carinho e paciência, respeitando seu ritmo até que se sentisse seguro para permanecer na sala.
+            </p>
+          </article>
+
+          <div class="pedro-sep anim-draw-x" style="--d: 4" aria-hidden="true"></div>
+
+          <article class="pedro-episode anim-soft" style="--d: 5">
+            <span class="pedro-episode__kicker">Evidência 02 · Resposta coletiva</span>
+            <h3 class="pedro-episode__title">Cooperação imediata no parque</h3>
+            <p class="pedro-episode__text">
+              No mesmo dia, no momento do parque, outra professora assumiu a turma da colega que precisou se ausentar brevemente — sem ninguém precisar pedir.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: TRÊS APRENDIZADOS DA SITUAÇÃO (TRÍPTICO EDITORIAL) -->
+    <section class="slide slide--uniavan" data-slide="5" data-title="Três Aprendizados da Situação" data-time="1 min">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Compreensão Pedagógica</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Três Aprendizados da Situação</span></span>
+          </h2>
+          <p class="slide__lead anim-soft" style="--d: 2">O que a cena do Jardim I e do parque revelou sobre cuidado, inclusão e trabalho em equipe.</p>
+        </header>
+
+        <div class="slide__body">
+          <div class="triptych">
+            <article class="triptych-col anim-soft" style="--d: 2">
+              <span class="triptych-col__num" aria-hidden="true">01</span>
+              <div class="triptych-col__rule anim-draw-x" style="--d: 2" aria-hidden="true"></div>
+              <h3 class="triptych-col__title"><span class="hl-sweep" style="--d: 2">Acolher</span> é prática pedagógica</h3>
+              <p class="triptych-col__text">É o cuidado cotidiano que cria segurança emocional e abre espaço para que a criança se envolva e aprenda.</p>
+              <span class="triptych-col__key">Cuidado + ensino inseparáveis</span>
+            </article>
+
+            <div class="triptych__line anim-draw-y" style="--d: 3" aria-hidden="true"></div>
+
+            <article class="triptych-col anim-soft" style="--d: 4">
+              <span class="triptych-col__num" aria-hidden="true">02</span>
+              <div class="triptych-col__rule anim-draw-x" style="--d: 4" aria-hidden="true"></div>
+              <h3 class="triptych-col__title"><span class="hl-sweep" style="--d: 4">Adaptação</span> pede carinho e tempo</h3>
+              <p class="triptych-col__text">Não se resolve apenas com técnica: diante das especificidades de cada criança, exige sensibilidade, escuta e paciência.</p>
+              <span class="triptych-col__key">Respeito ao ritmo singular</span>
+            </article>
+
+            <div class="triptych__line anim-draw-y" style="--d: 5" aria-hidden="true"></div>
+
+            <article class="triptych-col anim-soft" style="--d: 6">
+              <span class="triptych-col__num" aria-hidden="true">03</span>
+              <div class="triptych-col__rule anim-draw-x" style="--d: 6" aria-hidden="true"></div>
+              <h3 class="triptych-col__title"><span class="hl-sweep" style="--d: 6">Parceria</span> torna o trabalho mais leve</h3>
+              <p class="triptych-col__text">Cobrir a colega no parque não foi favor pessoal, mas expressão de uma organização coletiva que sustenta toda a escola.</p>
+              <span class="triptych-col__key">Ponte para a potencialidade do CEI</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: POTENCIALIDADE IDENTIFICADA (CONSTELAÇÃO SVG) -->
+    <section class="slide slide--uniavan" data-slide="6" data-title="Uma Potencialidade Identificada" data-time="1 min 15 s">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Potencialidade Identificada</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Rede de Parceria Institucional</span></span>
+          </h2>
+        </header>
+
+        <div class="slide__body">
+          <div class="constellation-layout">
+            <div class="constellation-canvas">
+              <svg class="constellation-svg" viewBox="0 0 500 400" fill="none" aria-label="Diagrama da rede de parceria em torno da gestão escolar">
+                <!-- Anéis orbitais -->
+                <circle cx="250" cy="200" r="150" stroke="#55AF32" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="5 6" class="anim-svg-stroke" style="--len: 960; --dur: 2s; --d: 1" />
+                <circle cx="250" cy="200" r="95" stroke="#1F6B45" stroke-opacity="0.18" stroke-width="1.2" class="anim-svg-stroke" style="--len: 620; --dur: 1.6s; --d: 2" />
+
+                <!-- Conexões radiais -->
+                <line x1="250" y1="200" x2="250" y2="52" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 160; --dur: 1s; --d: 2" />
+                <line x1="250" y1="200" x2="385" y2="112" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 170; --dur: 1s; --d: 3" />
+                <line x1="250" y1="200" x2="385" y2="288" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 170; --dur: 1s; --d: 3" />
+                <line x1="250" y1="200" x2="250" y2="348" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 160; --dur: 1s; --d: 4" />
+                <line x1="250" y1="200" x2="115" y2="288" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 170; --dur: 1s; --d: 4" />
+                <line x1="250" y1="200" x2="115" y2="112" stroke="#55AF32" stroke-width="2" stroke-opacity="0.45" class="anim-svg-stroke" style="--len: 170; --dur: 1s; --d: 5" />
+
+                <!-- Núcleo central -->
+                <g class="anim-bloom" style="--d: 2">
+                  <circle cx="250" cy="200" r="58" fill="#1F6B45" />
+                  <text x="250" y="194" text-anchor="middle" fill="#8FE66E" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">GESTÃO</text>
+                  <text x="250" y="213" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Monalisa</text>
+                </g>
+
+                <!-- 6 nós satélite -->
+                <g class="constellation-node-float anim-bloom" style="--d: 3">
+                  <rect x="190" y="24" width="120" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="250" y="47" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Professoras</text>
+                </g>
+
+                <g class="constellation-node-float--alt anim-bloom" style="--d: 4">
+                  <rect x="336" y="88" width="112" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="392" y="111" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Agentes</text>
+                </g>
+
+                <g class="constellation-node-float anim-bloom" style="--d: 4">
+                  <rect x="336" y="276" width="112" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="392" y="299" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Limpeza</text>
+                </g>
+
+                <g class="constellation-node-float--alt anim-bloom" style="--d: 5">
+                  <rect x="194" y="340" width="112" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="250" y="363" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Cozinha</text>
+                </g>
+
+                <g class="constellation-node-float anim-bloom" style="--d: 5">
+                  <rect x="52" y="276" width="112" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="108" y="299" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Famílias</text>
+                </g>
+
+                <g class="constellation-node-float--alt anim-bloom" style="--d: 6">
+                  <rect x="52" y="88" width="112" height="36" rx="18" fill="#EFF7EB" stroke="#55AF32" stroke-width="1.5" />
+                  <text x="108" y="111" text-anchor="middle" fill="#1F6B45" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Crianças</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="constellation-copy">
+              <h3 class="constellation-copy__sub anim-soft" style="--d: 2">Uma infraestrutura invisível</h3>
+
+              <blockquote class="constellation-quote anim-soft" style="--d: 3">
+                Nas conversas espontâneas durante a rotina, funcionárias da limpeza (inclusive enquanto higienizavam a sala do Jardim I), profissionais da cozinha, professoras e famílias falavam com carinho da diretora Monalisa e lamentavam sua transferência.
+              </blockquote>
+
+              <p class="constellation-anchor anim-soft" style="--d: 5">
+                Quando a equipe de apoio fala bem da gestão, isso indica vínculo — e vínculo sustenta a rotina.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: ESPAÇO E INFRAESTRUTURA -->
+    <section class="slide slide--uniavan" data-slide="7" data-title="Espaço e Infraestrutura" data-time="1 min">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Desafio ou Necessidade</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Espaço Físico e Infraestrutura</span></span>
+          </h2>
+          <p class="slide__lead anim-soft" style="--d: 2">Leitura sem julgamentos diante do crescimento previsto da unidade.</p>
+        </header>
+
+        <div class="slide__body">
+          <div class="infra-editorial">
+            <div class="infra-year-col">
+              <div class="infra-year">
+                <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 2">2027</span></span>
+              </div>
+              <div class="infra-arrow-row anim-left" style="--d: 3">
+                <span>Jardim I</span>
+                <span aria-hidden="true">→</span>
+                <span>Novo Jardim II</span>
+              </div>
+              <p class="infra-year-desc anim-soft" style="--d: 4">
+                Abertura de nova sala informada pela diretora Monalisa no momento da autorização e retomada no fechamento do relatório.
+              </p>
+            </div>
+
+            <div class="triptych__line anim-draw-y" style="--d: 3" aria-hidden="true"></div>
+
+            <div class="infra-list">
+              <article class="infra-row anim-soft" style="--d: 3">
+                <svg class="infra-row__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M5 18L20 6L35 18V34H24V24H16V34H5V18Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" class="anim-svg-stroke" style="--len: 140; --dur: 1.2s; --d: 3" />
+                </svg>
+                <div>
+                  <h3 class="infra-row__title">Residência adaptada com pouco espaço</h3>
+                  <p class="infra-row__desc">A estrutura residencial restringe a circulação, o armazenamento de materiais e a ampliação de salas para 115 crianças.</p>
+                </div>
+              </article>
+
+              <article class="infra-row anim-soft" style="--d: 4">
+                <svg class="infra-row__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <path d="M8 22C8 15 14 10 21 11C26 7 34 11 33 19C36 20 36 26 31 26H10C6 26 6 22 8 22Z" stroke="currentColor" stroke-width="2.2" class="anim-svg-stroke" style="--len: 130; --dur: 1.2s; --d: 4" />
+                  <path d="M14 31L12 35M21 31L19 35M28 31L26 35" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" class="anim-svg-stroke" style="--len: 40; --dur: 0.9s; --d: 5" />
+                </svg>
+                <div>
+                  <h3 class="infra-row__title">Alagamentos em chuvas fortes</h3>
+                  <p class="infra-row__desc">Algumas áreas sofrem acúmulo de água em dias de temporal, demandando drenagem adequada.</p>
+                </div>
+              </article>
+
+              <article class="infra-row anim-soft" style="--d: 5">
+                <svg class="infra-row__icon infra-row__icon--green" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                  <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="2.2" class="anim-svg-stroke" style="--len: 100; --dur: 1.1s; --d: 5" />
+                  <path d="M14 20.5L18.5 25L27 15.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="anim-svg-stroke" style="--len: 30; --dur: 0.9s; --d: 6" />
+                </svg>
+                <div>
+                  <h3 class="infra-row__title">Dedicação e desejo de melhorar</h3>
+                  <p class="infra-row__desc">A equipe compensa parte das limitações com organização coletiva e faz muito com o que tem em mãos.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="editorial-foot anim-soft" style="--d: 6">
+            <span class="editorial-foot__bar anim-draw-x" style="--d: 6" aria-hidden="true"></span>
+            <span>O limite é físico, não de compromisso.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: SÍNTESE DO DIAGNÓSTICO (SPLIT 50/50 FULL-BLEED) -->
+    <section class="slide slide--fullbleed" data-slide="8" data-title="Síntese do Diagnóstico" data-time="50 s">
+      <div class="diag-split">
+        <section class="diag-half diag-half--green anim-left" style="--d: 0">
+          <span class="diag-half__eyebrow">Base Humana · Força Interna</span>
+          <h2 class="diag-half__title">Potencialidades</h2>
+
+          <ul class="diag-items">
+            <li class="anim-soft" style="--d: 2">
+              <strong>Rede de parceria</strong>
+              <span>Cooperação cotidiana entre docentes, agentes, cozinha, limpeza e famílias.</span>
+            </li>
+            <li class="anim-soft" style="--d: 3">
+              <strong>Vínculo com a direção</strong>
+              <span>Reconhecimento espontâneo e afetuoso à gestão da diretora Monalisa.</span>
+            </li>
+            <li class="anim-soft" style="--d: 4">
+              <strong>Acolhimento como regra</strong>
+              <span>Escuta paciente e cuidado no ritmo da criança como prática diária, não exceção.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="diag-half diag-half--light anim-right" style="--d: 1">
+          <span class="diag-half__eyebrow">Estrutura Física · Investimento</span>
+          <h2 class="diag-half__title">Necessidades</h2>
+
+          <ul class="diag-items">
+            <li class="anim-soft" style="--d: 2">
+              <strong>Ampliação de salas</strong>
+              <span>Adequação estrutural para receber a nova turma de Jardim II prevista para 2027.</span>
+            </li>
+            <li class="anim-soft" style="--d: 3">
+              <strong>Drenagem das áreas afetadas</strong>
+              <span>Solução preventiva contra alagamentos provocados por chuvas fortes.</span>
+            </li>
+            <li class="anim-soft" style="--d: 4">
+              <strong>Mais espaço físico</strong>
+              <span>Superação dos limites de uma residência adaptada para 115 crianças.</span>
+            </li>
+          </ul>
+        </section>
+
+        <div class="diag-bridge anim-bloom" style="--d: 5">
+          As duas colunas não se anulam: <span>o que falta é investimento; o que sobra é compromisso.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: GALERIA DO ESTÁGIO (FOTOS REAIS DO CEI) -->
+    <section class="slide slide--uniavan" data-slide="9" data-title="Galeria do Estágio — Registros do CEI" data-time="Visual">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <div class="gallery-head-row">
+          <header style="display:flex;flex-direction:column;gap:4px;">
+            <span class="slide__eyebrow anim-left" style="--d: 0">Registros Fotográficos</span>
+            <h2 class="slide__title">
+              <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Galeria do Estágio</span></span>
+            </h2>
+          </header>
+
+          <div id="galleryFilters" class="gallery-filters anim-soft" style="--d: 2" role="group" aria-label="Filtrar fotos por tema">
+            <button class="gallery-filter is-active" type="button" data-filter="all">Todas (10)</button>
+            <button class="gallery-filter" type="button" data-filter="sala">Sala &amp; Materiais (3)</button>
+            <button class="gallery-filter" type="button" data-filter="equipe">Equipe &amp; Rotina (3)</button>
+            <button class="gallery-filter" type="button" data-filter="espacos">Espaços &amp; Estrutura (4)</button>
+          </div>
+        </div>
+
+        <div class="slide__body">
+          <div class="gallery-main">
+            <div class="gallery-stage anim-zoom-settle" style="--d: 2">
+              <img id="galleryStageBg" class="gallery-stage__bg" src="assets/fotos/sala-mesas.jpg" alt="" aria-hidden="true" />
+              <img id="galleryStageImg" class="gallery-stage__img" src="assets/fotos/sala-mesas.jpg" alt="Sala de referência do Jardim I" />
+              <span id="galleryBadge" class="gallery-badge">01 / 10</span>
+              <button id="galleryPrev" class="gallery-arrow gallery-arrow--prev" type="button" aria-label="Foto anterior">‹</button>
+              <button id="galleryNext" class="gallery-arrow gallery-arrow--next" type="button" aria-label="Próxima foto">›</button>
+            </div>
+
+            <div id="galleryInfo" class="gallery-info anim-right" style="--d: 3">
+              <span id="galleryCat" class="gallery-info__cat">Sala &amp; Materiais</span>
+              <h3 id="galleryTitle" class="gallery-info__title">Sala de Referência · Jardim I</h3>
+              <p id="galleryDesc" class="gallery-info__desc">
+                Mobiliário adaptado à altura das crianças e estante acessível no cotidiano da turma observada durante o estágio.
+              </p>
+              <div class="gallery-info__actions">
+                <button id="galleryZoomBtn" class="gallery-zoom-btn" type="button">Ampliar foto em tela cheia</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="galleryStrip" class="gallery-strip" data-lenis-prevent aria-label="Miniaturas da galeria"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: O QUE O ESTÁGIO ACRESCENTOU -->
+    <section class="slide slide--uniavan" data-slide="10" data-title="O Que o Estágio Acrescentou" data-time="1 min">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#55AF32" stroke-width="2" fill="#FFFFFF" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#55AF32" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Reflexões Formativas</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">O Que o Estágio Acrescentou</span></span>
+          </h2>
+          <p class="slide__lead anim-soft" style="--d: 2">Três transformações concretas na forma de enxergar a docência na Educação Infantil.</p>
+        </header>
+
+        <div class="slide__body">
+          <div class="impact-bands">
+            <article class="impact-band anim-soft" style="--d: 2">
+              <svg class="impact-band__icon" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                <path d="M4 22C8.5 13.5 15 10 22 10C29 10 35.5 13.5 40 22C35.5 30.5 29 34 22 34C15 34 8.5 30.5 4 22Z" stroke="currentColor" stroke-width="2.2" class="anim-svg-stroke" style="--len: 120; --dur: 1.2s; --d: 2" />
+                <circle cx="22" cy="22" r="5" stroke="#1F6B45" stroke-width="2.2" class="anim-svg-stroke" style="--len: 40; --dur: 1s; --d: 3" />
+              </svg>
+              <h3 class="impact-band__title">Um olhar integral</h3>
+              <p class="impact-band__desc">Ver a criança por inteiro — corpo, afeto, rotina e participação — sem separar cuidado de ensino.</p>
+            </article>
+
+            <article class="impact-band anim-soft" style="--d: 4">
+              <svg class="impact-band__icon" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                <circle cx="22" cy="14" r="5" stroke="currentColor" stroke-width="2.2" class="anim-svg-stroke" style="--len: 40; --dur: 1s; --d: 4" />
+                <circle cx="11" cy="28" r="4" stroke="#1F6B45" stroke-width="2.2" class="anim-svg-stroke" style="--len: 35; --dur: 1s; --d: 5" />
+                <circle cx="33" cy="28" r="4" stroke="#1F6B45" stroke-width="2.2" class="anim-svg-stroke" style="--len: 35; --dur: 1s; --d: 5" />
+                <path d="M18 18L13 24M26 18L31 24M15 28H29" stroke="currentColor" stroke-width="2" class="anim-svg-stroke" style="--len: 60; --dur: 1s; --d: 5" />
+              </svg>
+              <h3 class="impact-band__title">Estratégias de participação</h3>
+              <p class="impact-band__desc">Planejar formas reais de envolvimento em sala de aula, nas recreações e nas vivências coletivas.</p>
+            </article>
+
+            <article class="impact-band anim-soft" style="--d: 6">
+              <svg class="impact-band__icon" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                <path d="M22 36C22 36 8 27 8 16.5C8 11.8 11.8 8 16.4 8C19.2 8 21.3 9.4 22 11.2C22.7 9.4 24.8 8 27.6 8C32.2 8 36 11.8 36 16.5C36 27 22 36 22 36Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" class="anim-svg-stroke" style="--len: 120; --dur: 1.3s; --d: 6" />
+              </svg>
+              <h3 class="impact-band__title">O <span class="hl-sweep" style="--d: 6">afeto como método</span></h3>
+              <p class="impact-band__desc">Dedicação, paciência e amor altruísta, atentos aos mínimos detalhes, fazem diferença na vida do aluno.</p>
+            </article>
+          </div>
+
+          <div class="editorial-foot anim-soft" style="--d: 8">
+            <span class="editorial-foot__bar anim-draw-x" style="--d: 8" aria-hidden="true"></span>
+            <span>Aprendi a observar com atenção antes de intervir.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: QUESTÃO PARA A BANCA (PALCO VERDE-FLORESTA) -->
+    <section class="slide slide--forest" data-slide="11" data-title="Questão para a Banca" data-time="1 min">
+      <svg class="slide__check-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="#8FE66E" stroke-width="2" fill="rgba(255,255,255,0.08)" />
+        <path d="M20 33.5L28.5 42L45 22.5" stroke="#8FE66E" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <img class="slide__dots-bg" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+      <div class="forest-aurora" aria-hidden="true"></div>
+
+      <div class="slide__inner">
+        <header class="slide__header">
+          <span class="slide__eyebrow anim-left" style="--d: 0">Diálogo com a Banca</span>
+          <h2 class="slide__title">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 1">Questão Surgida das Observações</span></span>
+          </h2>
+        </header>
+
+        <div class="slide__body">
+          <div class="question-stage">
+            <blockquote class="question-quote anim-soft" style="--d: 2">
+              “Como olhar cada criança por inteiro, com paciência e afeto, para ampliar sua participação em sala, nas recreações e nas vivências?”
+            </blockquote>
+
+            <div class="question-line anim-draw-center" style="--d: 4" aria-hidden="true"></div>
+
+            <div class="question-pillars">
+              <span class="question-concept anim-bloom" style="--d: 4">
+                <span class="question-concept__dot" aria-hidden="true"></span>Acolhimento cotidiano
+              </span>
+              <span class="question-concept anim-bloom" style="--d: 5">
+                <span class="question-concept__dot" aria-hidden="true"></span>Formação continuada
+              </span>
+              <span class="question-concept anim-bloom" style="--d: 6">
+                <span class="question-concept__dot" aria-hidden="true"></span>Parceria com as famílias
+              </span>
+            </div>
+
+            <p class="question-note anim-soft" style="--d: 7">
+              Uma pergunta sem resposta fechada — que segue aberta na prática docente. Gostaria de ouvir como vocês veem isso.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: CONSIDERAÇÕES FINAIS -->
+    <section class="slide slide--closing" data-slide="12" data-title="Considerações Finais" data-time="45 s">
+      <div class="closing-diag" aria-hidden="true"></div>
+      <img class="closing-dots-tl" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+      <img class="closing-dots-tr" src="assets/uniavan/dots-uniavan.svg" alt="" aria-hidden="true" />
+
+      <div class="slide__inner">
+        <div class="closing-stage">
+          <div class="closing-brands anim-soft" style="--d: 0">
+            <img class="cover-logo" src="assets/uniavan/logo-uniavan.png" alt="UNIAVAN — Inteligência Acadêmica" />
+            <img class="cover-mec" src="assets/uniavan/selo-mec.png" alt="Nota Máxima no MEC" />
+          </div>
+
+          <h2 class="closing-thesis">
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 2">“A teoria ganhou corpo e a</span></span>
+            <span class="anim-mask-wrap"><span class="anim-mask-line" style="--d: 3">prática ganhou nome.”</span></span>
+          </h2>
+
+          <div class="closing-underline anim-draw-center" style="--d: 3" aria-hidden="true"></div>
+
+          <div class="thanks-row">
+            <div class="thanks-col anim-soft" style="--d: 4">
+              <span class="thanks-col__role">Instituição</span>
+              <strong class="thanks-col__name">CEI Prof.ª Rosemary Klock</strong>
+              <span class="thanks-col__why">Pela abertura das portas e vivência diária.</span>
+            </div>
+            <div class="thanks-col anim-soft" style="--d: 5">
+              <span class="thanks-col__role">Gestão &amp; Equipe</span>
+              <strong class="thanks-col__name">Diretora Monalisa e equipe</strong>
+              <span class="thanks-col__why">Pelo acolhimento, diálogo e exemplo de parceria.</span>
+            </div>
+            <div class="thanks-col anim-soft" style="--d: 6">
+              <span class="thanks-col__role">Orientação</span>
+              <strong class="thanks-col__name">Profa. Fabiana Teles</strong>
+              <span class="thanks-col__why">Pelo acompanhamento atento em todo o percurso.</span>
+            </div>
+            <div class="thanks-col anim-soft" style="--d: 7">
+              <span class="thanks-col__role">Avaliação</span>
+              <strong class="thanks-col__name">Banca examinadora</strong>
+              <span class="thanks-col__why">Pela escuta e pelas contribuições.</span>
+            </div>
+          </div>
+
+          <div class="closing-cta anim-soft" style="--d: 8">
+            <span class="preloader__dot" aria-hidden="true"></span>
+            Obrigada! À disposição para as perguntas da banca.
+          </div>
+
+          <p class="closing-author anim-soft" style="--d: 9">
+            Maria Isabel Silva de Freitas · Pedagogia · Centro Universitário Avantis (UNIAVAN)
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       BARRA FLUTUANTE DE NAVEGAÇÃO (DISCRETA)
+       ========================================================= -->
+  <nav class="hud" aria-label="Controles da apresentação">
+    <button id="prevBtn" class="hud__btn" type="button" title="Slide anterior (↑ / ←)">◀</button>
+    <span id="slideCounter" class="hud__counter">01 / 12</span>
+    <button id="nextBtn" class="hud__btn" type="button" title="Próximo slide (↓ / →)">▶</button>
+    <span class="hud__sep" aria-hidden="true"></span>
+    <button id="overviewBtn" class="hud__btn" type="button" title="Grade de slides (G)">Slides</button>
+    <button id="fullscreenBtn" class="hud__btn" type="button" title="Tela cheia (F)">Tela cheia</button>
+    <button id="notesBtn" class="hud__btn hud__btn--icon" type="button" title="Roteiro privado da apresentadora (R)" aria-label="Abrir roteiro privado">☰</button>
+  </nav>
+
+  <!-- =========================================================
+       LIGHTBOX DE FOTOS (COM SETAS)
+       ========================================================= -->
+  <div id="lightbox" class="modal" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Visualização ampliada da fotografia">
+    <button id="lightboxClose" class="modal__close" type="button" aria-label="Fechar foto">✕</button>
+    <button id="lightboxPrev" class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto anterior">‹</button>
+    <button id="lightboxNext" class="lightbox__nav lightbox__nav--next" type="button" aria-label="Próxima foto">›</button>
+    <div class="lightbox__box">
+      <img id="lightboxImg" class="lightbox__img" src="" alt="" />
+      <p id="lightboxCap" class="lightbox__cap"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VISÃO GERAL DE SLIDES (TECLA G)
+       ========================================================= -->
+  <div id="overviewModal" class="modal" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Visão geral dos slides">
+    <button id="overviewClose" class="modal__close" type="button" aria-label="Fechar visão geral">✕</button>
+    <div class="overview-panel" data-lenis-prevent>
+      <div class="overview-panel__head">
+        <h2>Navegação Rápida · 12 Slides</h2>
+        <span style="font-size:0.84rem;color:var(--uniavan-muted);">Clique em um slide para ir direto</span>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PAINEL PRIVADO DE ROTEIRO (TECLA R)
+       ========================================================= -->
+  <aside id="notesDrawer" class="notes-drawer" data-lenis-prevent aria-label="Roteiro privado da apresentadora">
+    <div class="notes-drawer__head">
+      <h2 class="notes-drawer__title">Roteiro Privado</h2>
+      <button id="notesClose" class="notes-drawer__close" type="button" aria-label="Fechar roteiro">✕</button>
+    </div>
+
+    <div class="notes-timer">
+      <div>
+        <div style="font-size:0.7rem;font-weight:700;color:var(--uniavan-muted);text-transform:uppercase;">Cronômetro (meta 12:00)</div>
+        <div id="timerDisplay" class="notes-timer__clock">00:00</div>
+      </div>
+      <div class="notes-timer__btns">
+        <button id="timerToggle" class="notes-timer__btn" type="button">Iniciar</button>
+        <button id="timerReset" class="notes-timer__btn" type="button">Zerar</button>
+      </div>
+    </div>
+
+    <div class="notes-tabs" role="tablist">
+      <button id="tabSpeech" class="notes-tab is-active" type="button" role="tab" aria-selected="true">Fala do Slide</button>
+      <button id="tabBanca" class="notes-tab" type="button" role="tab" aria-selected="false">Perguntas da Banca (5)</button>
+    </div>
+
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
